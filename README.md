@@ -111,3 +111,9 @@ cp -r /tmp/skills-create-spec/create-spec ~/.claude/skills/
 #### 関連スキル
 
 - [skills-sdd](https://github.com/torifo/skills-sdd) — 大きな機能向けの3フェーズ仕様駆動開発
+
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo
